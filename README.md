@@ -15,7 +15,9 @@ El catálogo y las ventas se mantienen en memoria mientras el programa está abi
 ## Compilar
 
 ```bash
-gcc main.c libreria.c -o libreria
+chcp 65001
+gcc main.c libreria.c -o libreria.exe
+libreria.exe
 ```
 
 ## Ejecutar
